@@ -64,7 +64,6 @@ public class PaymentController {
                     e
             );
 
-            // Return a failure status so PayHere can retry if supported.
             return ResponseEntity.internalServerError()
                     .body("Notification processing failed");
         }

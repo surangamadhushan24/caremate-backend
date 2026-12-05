@@ -208,7 +208,7 @@ public class PaymentService {
     }
 
     public PaymentDTO getPaymentById(Long id) {
-        Payment payment = paymentRepository.findById(id)
+        Payment payment = paymentRepository.findTopByAppointment_IdOrderByCreatedAtDesc(id)
                 .orElseThrow(() -> new RuntimeException("Payment not found"));
 
         PaymentDTO dto = new PaymentDTO();
