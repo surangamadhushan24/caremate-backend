@@ -31,6 +31,7 @@ public class VideoCallService {
     }
 
     public VideoCallResponse createVideoCall(VideoCallRequest request) {
+        System.out.println("===========================================");
         Appointment appointment = appointmentRepository.findById(request.getAppointmentId())
                 .orElseThrow(() -> new CustomException(
                         "Appointment not found with ID: " + request.getAppointmentId()));

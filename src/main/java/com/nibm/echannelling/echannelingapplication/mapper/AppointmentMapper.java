@@ -34,7 +34,7 @@ public interface AppointmentMapper {
 
     List<AppointmentResponseDTO> toResponseDtoList(List<Appointment> entities);
 
-    // ---------- Helpers ----------
+
     @Named("stringToLocalDateTime")
     default LocalDateTime stringToLocalDateTime(String date) {
         return LocalDateTime.parse(date, FORMATTER);

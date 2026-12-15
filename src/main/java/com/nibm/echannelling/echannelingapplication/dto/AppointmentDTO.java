@@ -15,10 +15,4 @@ public class AppointmentDTO {
 
     private String symptoms;
 
-    public Long getDoctorId() { return doctorId; }
-    public void setDoctorId(Long doctorId) { this.doctorId = doctorId; }
-    public String getDate() { return date; }
-    public void setDate(String date) { this.date = date; }
-    public String getSymptoms() { return symptoms; }
-    public void setSymptoms(String symptoms) { this.symptoms = symptoms; }
 }
