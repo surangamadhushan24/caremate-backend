@@ -11,6 +11,7 @@ public class AppointmentResponseDTO {
     private Long patientId;
     private String patientName;
     private LocalDateTime date;
+    private String doctorSpecialty;
     private String status;
     private String meetingLink;
     private String symptoms;

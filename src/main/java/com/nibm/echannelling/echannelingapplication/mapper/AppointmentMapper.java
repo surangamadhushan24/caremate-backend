@@ -28,6 +28,7 @@ public interface AppointmentMapper {
 
     @Mapping(source = "doctor.id", target = "doctorId")
     @Mapping(source = "doctor.name", target = "doctorName")
+    @Mapping(source = "doctor.specialty" ,target = "doctorSpecialty")
     @Mapping(source = "patient.id", target = "patientId")
     @Mapping(source = "patient.name", target = "patientName")
     AppointmentResponseDTO toResponseDto(Appointment entity);
